@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0f1b2d, #000);
+  color: white;
+}
+
+.hidden {
+  display: none;
+}
+
+.center-card {
+  width: 320px;
+  margin: 20vh auto;
+  padding: 30px;
+  border-radius: 14px;
+  background: #0f172a;
+  text-align: center;
+}
+
+.center-card button {
+  background: #2563eb;
+  border: none;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 360px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #0f172a;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.card select,
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #1e293b;
+  color: white;
+}
+
+.card button {
+  width: 48%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#save {
+  background: #22c55e;
+}
+
+.danger {
+  background: #ef4444;
+}
+
+#dateRow {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  margin-bottom: 15px;
+}
+
+.date {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #1e293b;
+  cursor: pointer;
+}
+
+.date.active {
+  background: #2563eb;
+}
+
+.date.locked {
+  background: #334155;
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.year-panel {
+  background: white;
+  color: black;
+  padding: 10px;
+  border-radius: 12px;
+  overflow: auto;
+}
+
+#heatmap {
+  display: grid;
+  grid-template-columns: repeat(12, 18px);
+  gap: 4px;
+}
+
+.heat {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: #e5e7eb;
+}
+
+.heat.success { background: #22c55e; }
+.heat.average { background: #facc15; }
+.heat.miss { background: #ef4444; }
+.heat.locked { background: #9ca3af; }
+
+.analytics {
+  background: #0f172a;
+  border-radius: 16px;
+  padding: 10px;
+}
